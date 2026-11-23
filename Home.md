@@ -13,6 +13,7 @@ New to Tori Server? Start here!
 - [Getting Started](Getting-started) – Learn about Tori Server, system requirements, downloading, and installation.
 - [Create a Bot](Create-a-bot) – Learn how to create and configure your own Discord bot using the Tori Server API.
 - [Maven and Gradle](Maven-and-Gradle)
+- [Using Tori Bot Development Plugin in IntelliJ IDEA](Using-Tori-Bot-Development-Plugin-in-IntelliJ-IDEA)
 
 ---
 
